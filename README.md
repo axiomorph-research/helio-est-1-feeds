@@ -31,7 +31,7 @@ If you use these live forecast feeds in a benchmark, paper, or scoreboard evalua
 
 ```bibtex
 @dataset{axiomorph_helio_est_1_2026,
-  author    = {Melcher, Daniel and {Axiomorph Research}},
+  author    = {Melcher, Dan and {Axiomorph Research}},
   title     = {{HELIO-EST-1: Real-Time Probabilistic Space Weather Forecast Feeds}},
   year      = {2026},
   publisher = {GitHub},
