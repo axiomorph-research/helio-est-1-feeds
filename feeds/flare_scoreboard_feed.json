@@ -1,0 +1,85 @@
+{
+  "scoreboard": "SOLAR_FLARE_PROBABILITY",
+  "schema_version": "1.0",
+  "generated_utc": "2026-12-13T02:16:08+00:00",
+  "model": {
+    "model_id": "HELIO-EST-1",
+    "model_version": "1.0",
+    "model_category": "Empirical/Statistical Real-Time Probabilistic Estimator (Black-Box Feed)",
+    "forecast_cadence": "hourly_automated"
+  },
+  "forecasts": [
+    {
+      "issue_time_utc": "2026-12-12T16:00:00Z",
+      "published_utc": "2026-12-12T17:16:59+00:00",
+      "forecast_window_hours": 24,
+      "observed_goes_xray_class": "B3.8",
+      "prob_m_plus_24h": 0.081,
+      "prob_x_plus_24h": 0.007
+    },
+    {
+      "issue_time_utc": "2026-12-12T17:00:00Z",
+      "published_utc": "2026-12-12T17:47:04+00:00",
+      "forecast_window_hours": 24,
+      "observed_goes_xray_class": "B4.0",
+      "prob_m_plus_24h": 0.081,
+      "prob_x_plus_24h": 0.007
+    },
+    {
+      "issue_time_utc": "2026-12-12T18:00:00Z",
+      "published_utc": "2026-12-12T18:32:12+00:00",
+      "forecast_window_hours": 24,
+      "observed_goes_xray_class": "B4.5",
+      "prob_m_plus_24h": 0.077,
+      "prob_x_plus_24h": 0.007
+    },
+    {
+      "issue_time_utc": "2026-12-12T19:00:00Z",
+      "published_utc": "2026-12-12T19:32:23+00:00",
+      "forecast_window_hours": 24,
+      "observed_goes_xray_class": "B5.0",
+      "prob_m_plus_24h": 0.079,
+      "prob_x_plus_24h": 0.007
+    },
+    {
+      "issue_time_utc": "2026-12-12T20:00:00Z",
+      "published_utc": "2026-12-12T20:32:34+00:00",
+      "forecast_window_hours": 24,
+      "observed_goes_xray_class": "B3.6",
+      "prob_m_plus_24h": 0.079,
+      "prob_x_plus_24h": 0.007
+    },
+    {
+      "issue_time_utc": "2026-12-12T22:00:00Z",
+      "published_utc": "2026-12-12T23:12:18+00:00",
+      "forecast_window_hours": 24,
+      "observed_goes_xray_class": "B4.0",
+      "prob_m_plus_24h": 0.351,
+      "prob_x_plus_24h": 0.052
+    },
+    {
+      "issue_time_utc": "2026-12-12T23:00:00Z",
+      "published_utc": "2026-12-12T23:45:15+00:00",
+      "forecast_window_hours": 24,
+      "observed_goes_xray_class": "B4.1",
+      "prob_m_plus_24h": 0.351,
+      "prob_x_plus_24h": 0.052
+    },
+    {
+      "issue_time_utc": "2026-12-13T00:00:00Z",
+      "published_utc": "2026-12-13T00:45:35+00:00",
+      "forecast_window_hours": 24,
+      "observed_goes_xray_class": "B4.9",
+      "prob_m_plus_24h": 0.351,
+      "prob_x_plus_24h": 0.052
+    },
+    {
+      "issue_time_utc": "2026-12-13T01:00:00Z",
+      "published_utc": "2026-12-13T01:45:44+00:00",
+      "forecast_window_hours": 24,
+      "observed_goes_xray_class": null,
+      "prob_m_plus_24h": 0.016,
+      "prob_x_plus_24h": 0.005
+    }
+  ]
+}

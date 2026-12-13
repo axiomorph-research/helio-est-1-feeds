@@ -1,0 +1,85 @@
+{
+  "scoreboard": "IMF_BZ_L1_SOLAR_WIND",
+  "schema_version": "1.0",
+  "generated_utc": "2026-12-13T02:16:08+00:00",
+  "model": {
+    "model_id": "HELIO-EST-1",
+    "model_version": "1.0",
+    "model_category": "Empirical/Statistical Real-Time Probabilistic Estimator (Black-Box Feed)",
+    "forecast_cadence": "hourly_automated"
+  },
+  "forecasts": [
+    {
+      "issue_time_utc": "2026-12-12T16:00:00Z",
+      "published_utc": "2026-12-12T17:16:59+00:00",
+      "l1_imf_bz_gsm_nt": -1.53,
+      "l1_solar_wind_speed_kms": 385.4,
+      "l1_dynamic_pressure_npa": 0.23,
+      "disturbance_alert": false
+    },
+    {
+      "issue_time_utc": "2026-12-12T17:00:00Z",
+      "published_utc": "2026-12-12T17:47:04+00:00",
+      "l1_imf_bz_gsm_nt": -1.66,
+      "l1_solar_wind_speed_kms": 384.8,
+      "l1_dynamic_pressure_npa": 0.24,
+      "disturbance_alert": false
+    },
+    {
+      "issue_time_utc": "2026-12-12T18:00:00Z",
+      "published_utc": "2026-12-12T18:32:12+00:00",
+      "l1_imf_bz_gsm_nt": -1.45,
+      "l1_solar_wind_speed_kms": 385.8,
+      "l1_dynamic_pressure_npa": 0.26,
+      "disturbance_alert": false
+    },
+    {
+      "issue_time_utc": "2026-12-12T19:00:00Z",
+      "published_utc": "2026-12-12T19:32:23+00:00",
+      "l1_imf_bz_gsm_nt": -0.96,
+      "l1_solar_wind_speed_kms": 382.5,
+      "l1_dynamic_pressure_npa": 0.32,
+      "disturbance_alert": false
+    },
+    {
+      "issue_time_utc": "2026-12-12T20:00:00Z",
+      "published_utc": "2026-12-12T20:32:34+00:00",
+      "l1_imf_bz_gsm_nt": -1.74,
+      "l1_solar_wind_speed_kms": 373.5,
+      "l1_dynamic_pressure_npa": 0.29,
+      "disturbance_alert": false
+    },
+    {
+      "issue_time_utc": "2026-12-12T22:00:00Z",
+      "published_utc": "2026-12-12T23:12:18+00:00",
+      "l1_imf_bz_gsm_nt": -0.23,
+      "l1_solar_wind_speed_kms": 365.5,
+      "l1_dynamic_pressure_npa": 0.33,
+      "disturbance_alert": false
+    },
+    {
+      "issue_time_utc": "2026-12-12T23:00:00Z",
+      "published_utc": "2026-12-12T23:45:15+00:00",
+      "l1_imf_bz_gsm_nt": -0.1,
+      "l1_solar_wind_speed_kms": 358.9,
+      "l1_dynamic_pressure_npa": 0.31,
+      "disturbance_alert": false
+    },
+    {
+      "issue_time_utc": "2026-12-13T00:00:00Z",
+      "published_utc": "2026-12-13T00:45:35+00:00",
+      "l1_imf_bz_gsm_nt": 1.3,
+      "l1_solar_wind_speed_kms": 347.6,
+      "l1_dynamic_pressure_npa": 0.28,
+      "disturbance_alert": false
+    },
+    {
+      "issue_time_utc": "2026-12-13T01:00:00Z",
+      "published_utc": "2026-12-13T01:45:44+00:00",
+      "l1_imf_bz_gsm_nt": 1.36,
+      "l1_solar_wind_speed_kms": 344.5,
+      "l1_dynamic_pressure_npa": 0.28,
+      "disturbance_alert": false
+    }
+  ]
+}

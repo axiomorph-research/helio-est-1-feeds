@@ -1,0 +1,94 @@
+{
+  "scoreboard": "SEP_PROBABILITY",
+  "schema_version": "1.0",
+  "generated_utc": "2026-12-13T02:16:08+00:00",
+  "model": {
+    "model_id": "HELIO-EST-1",
+    "model_version": "1.0",
+    "model_category": "Empirical/Statistical Real-Time Probabilistic Estimator (Black-Box Feed)",
+    "forecast_cadence": "hourly_automated"
+  },
+  "forecasts": [
+    {
+      "issue_time_utc": "2026-12-12T16:00:00Z",
+      "published_utc": "2026-12-12T17:16:59+00:00",
+      "forecast_window_hours": 24,
+      "energy_channel": ">=10 MeV",
+      "threshold_pfu": 10.0,
+      "observed_proton_pfu": 0.2574508488178253,
+      "prob_sep_s1_24h": 0.123
+    },
+    {
+      "issue_time_utc": "2026-12-12T17:00:00Z",
+      "published_utc": "2026-12-12T17:47:04+00:00",
+      "forecast_window_hours": 24,
+      "energy_channel": ">=10 MeV",
+      "threshold_pfu": 10.0,
+      "observed_proton_pfu": 0.23211556673049927,
+      "prob_sep_s1_24h": 0.123
+    },
+    {
+      "issue_time_utc": "2026-12-12T18:00:00Z",
+      "published_utc": "2026-12-12T18:32:12+00:00",
+      "forecast_window_hours": 24,
+      "energy_channel": ">=10 MeV",
+      "threshold_pfu": 10.0,
+      "observed_proton_pfu": 0.22998221218585968,
+      "prob_sep_s1_24h": 0.123
+    },
+    {
+      "issue_time_utc": "2026-12-12T19:00:00Z",
+      "published_utc": "2026-12-12T19:32:23+00:00",
+      "forecast_window_hours": 24,
+      "energy_channel": ">=10 MeV",
+      "threshold_pfu": 10.0,
+      "observed_proton_pfu": 0.21226297318935394,
+      "prob_sep_s1_24h": 0.123
+    },
+    {
+      "issue_time_utc": "2026-12-12T20:00:00Z",
+      "published_utc": "2026-12-12T20:32:34+00:00",
+      "forecast_window_hours": 24,
+      "energy_channel": ">=10 MeV",
+      "threshold_pfu": 10.0,
+      "observed_proton_pfu": 0.28189507126808167,
+      "prob_sep_s1_24h": 0.123
+    },
+    {
+      "issue_time_utc": "2026-12-12T22:00:00Z",
+      "published_utc": "2026-12-12T23:12:18+00:00",
+      "forecast_window_hours": 24,
+      "energy_channel": ">=10 MeV",
+      "threshold_pfu": 10.0,
+      "observed_proton_pfu": 0.2503289580345154,
+      "prob_sep_s1_24h": 0.126
+    },
+    {
+      "issue_time_utc": "2026-12-12T23:00:00Z",
+      "published_utc": "2026-12-12T23:45:15+00:00",
+      "forecast_window_hours": 24,
+      "energy_channel": ">=10 MeV",
+      "threshold_pfu": 10.0,
+      "observed_proton_pfu": 0.270675927400589,
+      "prob_sep_s1_24h": 0.126
+    },
+    {
+      "issue_time_utc": "2026-12-13T00:00:00Z",
+      "published_utc": "2026-12-13T00:45:35+00:00",
+      "forecast_window_hours": 24,
+      "energy_channel": ">=10 MeV",
+      "threshold_pfu": 10.0,
+      "observed_proton_pfu": 0.2412032186985016,
+      "prob_sep_s1_24h": 0.126
+    },
+    {
+      "issue_time_utc": "2026-12-13T01:00:00Z",
+      "published_utc": "2026-12-13T01:45:44+00:00",
+      "forecast_window_hours": 24,
+      "energy_channel": ">=10 MeV",
+      "threshold_pfu": 10.0,
+      "observed_proton_pfu": 0.2289719432592392,
+      "prob_sep_s1_24h": 0.123
+    }
+  ]
+}

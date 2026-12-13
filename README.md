@@ -1,1 +1,23 @@
-# helio-est-1-feeds
+# HELIO-EST-1 — Live Real-Time Space Weather Forecast Feeds
+
+**Organization:** `axiomorph-research`  
+**Model ID:** `HELIO-EST-1` (v1.0 — Automated Empirical/Statistical Probabilistic Estimator)  
+**Cadence:** Hourly automated UTC updates
+
+## Machine-Readable Forecast Feeds (HTTPS / JSON & CSV)
+
+| Scoreboard Target | Format | Direct Raw Feed URL |
+|---|---|---|
+| **Geomagnetic Dst (3h Ahead + 90% Bounds)** | JSON | `https://raw.githubusercontent.com/axiomorph-research/helio-est-1-feeds/main/feeds/dst_scoreboard_feed.json` |
+| **Geomagnetic Dst (3h Ahead + 90% Bounds)** | CSV | `https://raw.githubusercontent.com/axiomorph-research/helio-est-1-feeds/main/feeds/dst_scoreboard_feed.csv` |
+| **L1 Solar Wind / IMF Bz Disturbance** | JSON | `https://raw.githubusercontent.com/axiomorph-research/helio-est-1-feeds/main/feeds/imf_bz_scoreboard_feed.json` |
+| **CME Arrival Time (Earth-Directed / Glancing)** | JSON | `https://raw.githubusercontent.com/axiomorph-research/helio-est-1-feeds/main/feeds/cme_arrival_scoreboard_feed.json` |
+| **Solar Flare 24h Probability (M+ / X+)** | JSON | `https://raw.githubusercontent.com/axiomorph-research/helio-est-1-feeds/main/feeds/flare_scoreboard_feed.json` |
+| **SEP 24h Probability (>=10 MeV, >=10 pfu)** | JSON | `https://raw.githubusercontent.com/axiomorph-research/helio-est-1-feeds/main/feeds/sep_scoreboard_feed.json` |
+| **Tamper-Evident Alert Ledger (SHA-256 Chain)** | JSONL | `https://raw.githubusercontent.com/axiomorph-research/helio-est-1-feeds/main/feeds/alerts_ledger_public.jsonl` |
+
+## Verification & Provenance
+All forecasts are strictly causal (zero lookahead), timestamped in ISO-8601 UTC at issuance, and logged prior to target realization for independent third-party verification (e.g., NASA CCMC Space Weather Scoreboards and Kyoto WDC Dst).
+
+## License
+Released under [CC0 1.0 Universal](LICENSE).

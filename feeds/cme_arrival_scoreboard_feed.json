@@ -1,0 +1,27 @@
+{
+  "scoreboard": "CME_ARRIVAL_TIME",
+  "schema_version": "1.0",
+  "generated_utc": "2026-12-13T02:16:08+00:00",
+  "model": {
+    "model_id": "HELIO-EST-1",
+    "model_version": "1.0",
+    "model_category": "Empirical/Statistical Real-Time Probabilistic Estimator (Black-Box Feed)",
+    "forecast_cadence": "hourly_automated"
+  },
+  "active_earth_directed_forecasts": [
+    {
+      "cme_start_time_utc": "2026-12-11T15:48Z",
+      "earth_impact_class": "GLANCING_POSSIBLE",
+      "predicted_arrival_utc": "2026-12-14T21:25:52Z",
+      "arrival_uncertainty_plus_minus_hr": 11.6,
+      "confidence_score": 0.35
+    },
+    {
+      "cme_start_time_utc": "2026-12-10T05:53Z",
+      "earth_impact_class": "EARTH_DIRECTED",
+      "predicted_arrival_utc": "2026-12-14T09:04:27Z",
+      "arrival_uncertainty_plus_minus_hr": 14.0,
+      "confidence_score": 0.75
+    }
+  ]
+}
