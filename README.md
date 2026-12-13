@@ -2,7 +2,8 @@
 
 **Organization:** `axiomorph-research`  
 **Model ID:** `HELIO-EST-1` (v1.0 — Automated Empirical/Statistical Probabilistic Estimator)  
-**Cadence:** Hourly automated UTC updates
+**Cadence:** Hourly automated UTC updates  
+**Contact:** `feeds@axiomorph-research.org`
 
 ## Machine-Readable Forecast Feeds (HTTPS / JSON & CSV)
 
@@ -19,5 +20,25 @@
 ## Verification & Provenance
 All forecasts are strictly causal (zero lookahead), timestamped in ISO-8601 UTC at issuance, and logged prior to target realization for independent third-party verification (e.g., NASA CCMC Space Weather Scoreboards and Kyoto WDC Dst).
 
+## Acknowledgments
+Real-time observational inputs and verification references are sourced from public scientific services:
+- **NASA Community Coordinated Modeling Center (CCMC)** — DONKI Space Weather Database of Notifications, Knowledge, Information, and Space Weather Scoreboards.
+- **NOAA Space Weather Prediction Center (SWPC)** — Real-time DSCOVR L1 solar wind/IMF and GOES X-ray/proton telemetry.
+- **World Data Center for Geomagnetism, Kyoto** — Real-time and provisional geomagnetic Dst index.
+
+## Citation
+If you use these live forecast feeds in a benchmark, paper, or scoreboard evaluation, please cite:
+
+```bibtex
+@dataset{axiomorph_helio_est_1_2026,
+  author    = {{Axiomorph Research}},
+  title     = {{HELIO-EST-1: Real-Time Probabilistic Space Weather Forecast Feeds}},
+  year      = {2026},
+  publisher = {GitHub},
+  url       = {https://github.com/axiomorph-research/helio-est-1-feeds},
+  license   = {CC0-1.0}
+}
+```
+
 ## License
-Released under [CC0 1.0 Universal](LICENSE).
+These forecast data feeds are dedicated to the public domain under [CC0 1.0 Universal](LICENSE).
