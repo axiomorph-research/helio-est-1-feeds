@@ -1,27 +1,13 @@
 {
   "scoreboard": "CME_ARRIVAL_TIME",
   "schema_version": "1.0",
-  "generated_utc": "2026-12-13T04:31:43+00:00",
+  "generated_utc": "2026-12-16T08:07:18+00:00",
   "model": {
     "model_id": "HELIO-EST-1",
     "model_version": "1.0",
+    "organization": "axiomorph-research",
     "model_category": "Empirical/Statistical Real-Time Probabilistic Estimator (Black-Box Feed)",
     "forecast_cadence": "hourly_automated"
   },
-  "active_earth_directed_forecasts": [
-    {
-      "cme_start_time_utc": "2026-12-11T15:48Z",
-      "earth_impact_class": "GLANCING_POSSIBLE",
-      "predicted_arrival_utc": "2026-12-14T22:00:13Z",
-      "arrival_uncertainty_plus_minus_hr": 11.7,
-      "confidence_score": 0.35
-    },
-    {
-      "cme_start_time_utc": "2026-12-10T05:53Z",
-      "earth_impact_class": "EARTH_DIRECTED",
-      "predicted_arrival_utc": "2026-12-14T10:00:40Z",
-      "arrival_uncertainty_plus_minus_hr": 14.0,
-      "confidence_score": 0.75
-    }
-  ]
+  "active_earth_directed_forecasts": []
 }
