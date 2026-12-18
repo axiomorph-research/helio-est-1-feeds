@@ -18,7 +18,7 @@
 | **Tamper-Evident Alert Ledger (SHA-256 Chain)** | JSONL | `https://raw.githubusercontent.com/axiomorph-research/helio-est-1-feeds/main/feeds/alerts_ledger_public.jsonl` |
 
 ## Verification & Provenance
-All forecasts are strictly causal (zero lookahead), timestamped in ISO-8601 UTC at issuance, and logged prior to target realization for independent third-party verification (e.g., NASA CCMC Space Weather Scoreboards and Kyoto WDC Dst).
+All forecasts are strictly causal (zero lookahead), timestamped in ISO-8601 UTC at issuance, and logged prior to target realization for independent third-party verification (e.g., NASA CCMC Space Weather Scoreboards and Kyoto WDC Dst). In `feeds/alerts_ledger_public.jsonl`, each record's `sha256` is a cryptographic commitment (`SHA-256("<prev_sha256>|<canonical_json>")` with sorted keys, starting from `GENESIS`) computed at issuance prior to redacting internal diagnostics, so third parties can independently verify unbroken `prev_sha256 -> sha256` chronological continuity across the full alert history.
 
 ## Acknowledgments
 Real-time observational inputs and verification references are sourced from public scientific services:
