@@ -1,7 +1,7 @@
 {
   "scoreboard": "CME_ARRIVAL_TIME",
   "schema_version": "1.0",
-  "generated_utc": "2026-12-18T15:49:12+00:00",
+  "generated_utc": "2026-12-18T16:04:19+00:00",
   "model": {
     "model_id": "HELIO-EST-1",
     "model_version": "1.0",
@@ -13,7 +13,7 @@
     {
       "cme_start_time_utc": "2026-12-17T02:53Z",
       "earth_impact_class": "EARTH_DIRECTED",
-      "predicted_arrival_utc": "2026-12-21T22:01:22Z",
+      "predicted_arrival_utc": "2026-12-21T22:00:01Z",
       "arrival_uncertainty_plus_minus_hr": 14.0,
       "confidence_score": 0.75
     }
