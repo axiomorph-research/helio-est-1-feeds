@@ -1,7 +1,7 @@
 {
   "scoreboard": "GEOMAGNETIC_DST",
   "schema_version": "1.0",
-  "generated_utc": "2026-12-20T07:27:20+00:00",
+  "generated_utc": "2026-12-20T07:42:27+00:00",
   "model": {
     "model_id": "HELIO-EST-1",
     "model_version": "1.0",
@@ -2192,6 +2192,18 @@
       "confidence_level": 0.9,
       "predicted_dst_lower_90_nt": -19.8,
       "predicted_dst_upper_90_nt": 9.7,
+      "storm_onset_flag": false
+    },
+    {
+      "issue_time_utc": "2026-12-20T07:00:00Z",
+      "published_utc": "2026-12-20T07:42:27+00:00",
+      "target_time_utc": "2026-12-20T10:00:00Z",
+      "lead_time_hours": 3,
+      "observed_dst_at_issue_nt": -1.0,
+      "predicted_dst_nt": -1.7,
+      "confidence_level": 0.9,
+      "predicted_dst_lower_90_nt": -11.4,
+      "predicted_dst_upper_90_nt": 8.0,
       "storm_onset_flag": false
     }
   ]
