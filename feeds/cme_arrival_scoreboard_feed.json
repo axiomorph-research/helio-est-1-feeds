@@ -1,7 +1,7 @@
 {
   "scoreboard": "CME_ARRIVAL_TIME",
   "schema_version": "1.0",
-  "generated_utc": "2026-12-24T13:48:13+00:00",
+  "generated_utc": "2026-12-24T14:03:19+00:00",
   "model": {
     "model_id": "HELIO-EST-1",
     "model_version": "1.0",
@@ -13,15 +13,15 @@
     {
       "cme_start_time_utc": "2026-12-22T18:00Z",
       "earth_impact_class": "GLANCING_POSSIBLE",
-      "predicted_arrival_utc": "2026-12-26T13:52:08Z",
-      "arrival_uncertainty_plus_minus_hr": 13.8,
+      "predicted_arrival_utc": "2026-12-26T14:49:01Z",
+      "arrival_uncertainty_plus_minus_hr": 13.9,
       "confidence_score": 0.35
     },
     {
       "cme_start_time_utc": "2026-12-21T16:24Z",
       "earth_impact_class": "GLANCING_POSSIBLE",
-      "predicted_arrival_utc": "2026-12-25T08:28:19Z",
-      "arrival_uncertainty_plus_minus_hr": 13.2,
+      "predicted_arrival_utc": "2026-12-25T09:20:35Z",
+      "arrival_uncertainty_plus_minus_hr": 13.3,
       "confidence_score": 0.35
     }
   ]
