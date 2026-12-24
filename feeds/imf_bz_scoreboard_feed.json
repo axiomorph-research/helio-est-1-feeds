@@ -1,7 +1,7 @@
 {
   "scoreboard": "IMF_BZ_L1_SOLAR_WIND",
   "schema_version": "1.0",
-  "generated_utc": "2026-12-24T07:30:26+00:00",
+  "generated_utc": "2026-12-24T07:45:34+00:00",
   "model": {
     "model_id": "HELIO-EST-1",
     "model_version": "1.0",
@@ -2224,6 +2224,14 @@
       "l1_imf_bz_gsm_nt": -2.54,
       "l1_solar_wind_speed_kms": 627.7,
       "l1_dynamic_pressure_npa": 4.85,
+      "disturbance_alert": false
+    },
+    {
+      "issue_time_utc": "2026-12-24T07:00:00Z",
+      "published_utc": "2026-12-24T07:45:34+00:00",
+      "l1_imf_bz_gsm_nt": 2.25,
+      "l1_solar_wind_speed_kms": 649.6,
+      "l1_dynamic_pressure_npa": 4.42,
       "disturbance_alert": false
     }
   ]
