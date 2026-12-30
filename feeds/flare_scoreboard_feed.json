@@ -1,7 +1,7 @@
 {
   "scoreboard": "SOLAR_FLARE_PROBABILITY",
   "schema_version": "1.0",
-  "generated_utc": "2026-12-30T15:21:27+00:00",
+  "generated_utc": "2026-12-30T15:36:38+00:00",
   "model": {
     "model_id": "HELIO-EST-1",
     "model_version": "1.0",
@@ -3439,6 +3439,14 @@
       "published_utc": "2026-12-30T14:35:59+00:00",
       "forecast_window_hours": 24,
       "observed_goes_xray_class": "B6.2",
+      "prob_m_plus_24h": 0.38,
+      "prob_x_plus_24h": 0.059
+    },
+    {
+      "issue_time_utc": "2026-12-30T15:00:00Z",
+      "published_utc": "2026-12-30T15:36:38+00:00",
+      "forecast_window_hours": 24,
+      "observed_goes_xray_class": "B5.3",
       "prob_m_plus_24h": 0.38,
       "prob_x_plus_24h": 0.059
     }
