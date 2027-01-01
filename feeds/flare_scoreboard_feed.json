@@ -1,7 +1,7 @@
 {
   "scoreboard": "SOLAR_FLARE_PROBABILITY",
   "schema_version": "1.0",
-  "generated_utc": "2027-01-01T23:15:34+00:00",
+  "generated_utc": "2027-01-01T23:31:50+00:00",
   "model": {
     "model_id": "HELIO-EST-1",
     "model_version": "1.0",
@@ -3889,6 +3889,14 @@
       "observed_goes_xray_class": "C1.5",
       "prob_m_plus_24h": 0.363,
       "prob_x_plus_24h": 0.055
+    },
+    {
+      "issue_time_utc": "2027-01-01T23:00:00Z",
+      "published_utc": "2027-01-01T23:31:50+00:00",
+      "forecast_window_hours": 24,
+      "observed_goes_xray_class": "C5.4",
+      "prob_m_plus_24h": 0.46,
+      "prob_x_plus_24h": 0.084
     }
   ]
 }
