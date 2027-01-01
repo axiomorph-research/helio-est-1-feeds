@@ -1,7 +1,7 @@
 {
   "scoreboard": "SEP_PROBABILITY",
   "schema_version": "1.0",
-  "generated_utc": "2027-01-01T21:28:28+00:00",
+  "generated_utc": "2027-01-01T21:43:40+00:00",
   "model": {
     "model_id": "HELIO-EST-1",
     "model_version": "1.0",
@@ -4356,6 +4356,15 @@
       "threshold_pfu": 10.0,
       "observed_proton_pfu": 0.40353280305862427,
       "prob_sep_s1_24h": 0.222
+    },
+    {
+      "issue_time_utc": "2027-01-01T21:00:00Z",
+      "published_utc": "2027-01-01T21:43:40+00:00",
+      "forecast_window_hours": 24,
+      "energy_channel": ">=10 MeV",
+      "threshold_pfu": 10.0,
+      "observed_proton_pfu": 0.6067515015602112,
+      "prob_sep_s1_24h": 0.248
     }
   ]
 }
